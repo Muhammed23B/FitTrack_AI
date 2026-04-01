@@ -1,0 +1,99 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Full screen */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Main container */
+.register-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;   /* vertical layout */
+  align-items: center;
+  padding-top: 70px;        /* push from top */
+  background: linear-gradient(135deg, #6a0dad, #3f51b5);
+}
+
+/* App Title */
+.app-title {
+  color: white;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Glass Card */
+.register-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  padding: 40px 35px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.register-card h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Input Fields */
+.input-field {
+  width: 100%;
+  padding: 14px 18px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.input-field:focus {
+  transform: scale(1.02);
+}
+
+/* Register Button */
+.register-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #6a0dad;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.register-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Login text */
+.login-text {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-text span {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-text span:hover {
+  text-decoration: underline;
+}
